@@ -1,9 +1,14 @@
+/* ===== GLOBAL THEME ===== */
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary: #0f172a;     /* Dark blue */
+  --secondary: #1e293b;
+  --background: #f8fafc;  /* App background */
+  --card: #ffffff;
+  --text: #0f172a;
 }
+
 
 @theme inline {
   --color-background: var(--background);
@@ -20,7 +25,7 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  font-family: Inter, Arial, Helvetica, sans-serif;
 }
